@@ -16,7 +16,7 @@
     "what-input": "6.0.2"
   },
   "devDependencies": {
-    "@babel/core": "7.29.13",
+    "@babel/core": "7.29.16",
     "@babel/preset-env": "7.29.14",
     "@babel/register": "^7.29.13",
     "autoprefixer": "^10.7.0",
