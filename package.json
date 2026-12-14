@@ -39,7 +39,7 @@
     "panini": "^1.7.2",
     "rimraf": "^6.1.4",
     "style-sherpa": "^1.0.2",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "repository": {
     "type": "git",
